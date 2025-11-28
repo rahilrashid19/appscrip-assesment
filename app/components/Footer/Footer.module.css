@@ -1,0 +1,279 @@
+.footer {
+  background: #000;
+  color: #fff;
+  padding: 50px 0 20px;
+  margin-top: auto;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.footerTop {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 60px;
+  margin-bottom: 40px;
+  padding-bottom: 40px;
+  border-bottom: 1px solid #333;
+}
+
+.footerNewsletter {
+}
+
+.footerContact {
+}
+
+.footerTitle {
+  font-size: 18px;
+  margin-bottom: 20px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.footerText {
+  font-size: 14px;
+  margin-bottom: 12px;
+  opacity: 0.8;
+  line-height: 1.6;
+}
+
+.newsletterForm {
+  display: flex;
+  gap: 0;
+  margin-top: 20px;
+}
+
+.newsletterInput {
+  flex: 1;
+  padding: 12px 15px;
+  border: 1px solid #fff;
+  background: transparent;
+  color: #fff;
+  font-size: 14px;
+  border-radius: 4px 0 0 4px;
+}
+
+.newsletterInput::placeholder {
+  color: #999;
+}
+
+.newsletterInput:focus {
+  outline: none;
+  border-color: #fff;
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.subscribeBtn {
+  padding: 12px 30px;
+  background: #fff;
+  color: #000;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  border-radius: 0 4px 4px 0;
+  white-space: nowrap;
+}
+
+.subscribeBtn:hover {
+  background: #f0f0f0;
+  transform: translateX(2px);
+}
+
+.footerBottom {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 60px;
+  margin-top: 40px;
+}
+
+.footerColumn {
+}
+
+.footerColumnTitle {
+  font-size: 16px;
+  margin-bottom: 20px;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+}
+
+.paymentTitle {
+  margin-top: 20px;
+}
+
+.footerList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footerListItem {
+  font-size: 14px;
+  margin-bottom: 10px;
+  opacity: 0.8;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.footerListItem:hover {
+  opacity: 1;
+  padding-left: 5px;
+}
+
+.socialIcons {
+  display: flex;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.socialIcon {
+  font-size: 24px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+  opacity: 0.8;
+}
+
+.socialIcon:hover {
+  transform: scale(1.2);
+  opacity: 1;
+}
+
+.paymentIcons {
+  display: flex;
+  gap: 12px;
+  margin-top: 15px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.paymentLogo {
+  width: 64px;
+  height: 40px;
+  position: relative;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+  background: #fff;
+}
+
+.paymentLogo :global(img) {
+  object-fit: cover;
+}
+
+.footerCopyright {
+  text-align: center;
+  margin-top: 40px;
+  padding-top: 30px;
+  border-top: 1px solid #333;
+  font-size: 13px;
+  opacity: 0.6;
+}
+
+.divider {
+  height: 1px;
+  background: #333;
+  margin: 30px 0;
+}
+
+/* Tablet Responsive */
+@media (max-width: 1024px) {
+  .footerTop {
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+  }
+
+  .footerBottom {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+  }
+}
+
+/* Tablet Responsive */
+@media (max-width: 768px) {
+  .footer {
+    padding: 40px 0 20px;
+  }
+
+  .footerTop {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    margin-bottom: 30px;
+    padding-bottom: 30px;
+  }
+
+  .footerBottom {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .newsletterForm {
+    flex-direction: column;
+  }
+
+  .newsletterInput {
+    border-radius: 4px;
+    border: 1px solid #fff;
+  }
+
+  .subscribeBtn {
+    border-radius: 4px;
+    padding: 12px 20px;
+  }
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+  .footer {
+    padding: 30px 0 15px;
+  }
+
+  .container {
+    padding: 0 15px;
+  }
+
+  .footerTitle {
+    font-size: 16px;
+    margin-bottom: 15px;
+  }
+
+  .footerText {
+    font-size: 13px;
+  }
+
+  .footerColumnTitle {
+    font-size: 14px;
+    margin-bottom: 15px;
+  }
+
+  .footerListItem {
+    font-size: 13px;
+    margin-bottom: 8px;
+  }
+
+  .footerTop,
+  .footerBottom {
+    gap: 25px;
+  }
+
+  .socialIcons {
+    gap: 12px;
+  }
+
+  .socialIcon {
+    font-size: 20px;
+  }
+
+  .paymentIcon {
+    font-size: 28px;
+  }
+
+  .footerCopyright {
+    font-size: 11px;
+    margin-top: 30px;
+    padding-top: 20px;
+  }
+}

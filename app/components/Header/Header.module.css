@@ -1,0 +1,209 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: #ffffff;
+  border-bottom: 1px solid #ececec;
+  box-shadow: 0 1px 0 rgba(0, 0, 0, 0.04);
+}
+
+.utilityBar {
+  background: #fafafa;
+  border-bottom: 1px solid #f0f0f0;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+}
+
+.utilityContent {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 10px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  color: #555;
+}
+
+.utilityText {
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.utilityLinks {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.utilityLink {
+  background: none;
+  border: none;
+  color: inherit;
+  text-transform: uppercase;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  cursor: pointer;
+}
+
+.utilityLink:hover {
+  color: #1a1a1a;
+}
+
+.dot {
+  display: inline-block;
+  opacity: 0.4;
+}
+
+.brandRow {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 18px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.brandGroup {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.menuButton {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid #dcdcdc;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.menuButton span {
+  width: 18px;
+  height: 2px;
+  background: #1a1a1a;
+  display: block;
+}
+
+.brandHelper {
+  font-size: 12px;
+  letter-spacing: 0.3em;
+  color: #888;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 0.6em;
+}
+
+.actionCluster {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.iconButton {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 1px solid #e3e3e3;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.iconButton:hover {
+  transform: translateY(-2px);
+  border-color: #bbb;
+}
+
+.langSelect {
+  border: 1px solid #e0e0e0;
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  background: #fff;
+}
+
+.nav {
+  border-top: 1px solid #f0f0f0;
+  padding: 14px 0 10px;
+}
+
+.navList {
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  padding: 0 24px 6px;
+}
+
+.navItem {
+  font-size: 13px;
+  letter-spacing: 0.3em;
+  font-weight: 600;
+  cursor: pointer;
+  position: relative;
+  padding-bottom: 6px;
+}
+
+.navItem::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 2px;
+  background: #1a1a1a;
+  transition: width 0.2s ease;
+}
+
+.navItem:hover::after {
+  width: 100%;
+}
+
+@media (max-width: 900px) {
+  .brandRow {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .logo {
+    letter-spacing: 0.3em;
+  }
+
+  .navList {
+    flex-wrap: wrap;
+    gap: 18px;
+  }
+}
+
+@media (max-width: 600px) {
+  .utilityContent {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .actionCluster {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .navList {
+    justify-content: flex-start;
+    overflow-x: auto;
+  }
+}

@@ -1,0 +1,150 @@
+/* Sidebar Styles */
+
+.sidebar {
+  width: 260px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 12px;
+  letter-spacing: 0.16em;
+}
+
+.countRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #efefef;
+}
+
+.countText {
+  font-weight: 700;
+}
+
+.resetBtn {
+  border: none;
+  background: none;
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  cursor: pointer;
+}
+
+.checkboxRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 0;
+  border-bottom: 1px solid #efefef;
+  text-transform: uppercase;
+}
+
+.checkboxRow input {
+  width: 16px;
+  height: 16px;
+  accent-color: #1a1a1a;
+}
+
+.section {
+  border-bottom: 1px solid #efefef;
+}
+
+.sectionToggle {
+  width: 100%;
+  background: none;
+  border: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 0;
+  text-transform: uppercase;
+}
+
+.sectionTitle {
+  font-weight: 600;
+}
+
+.sectionRight {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  color: #9c9c9c;
+}
+
+.sectionValue {
+  max-width: 110px;
+  text-align: right;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.chevron {
+  font-size: 16px;
+  color: #333;
+}
+
+.options {
+  padding-bottom: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.unselectBtn {
+  border: none;
+  background: none;
+  color: #9fa0a4;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  align-self: flex-start;
+  margin-bottom: 4px;
+  cursor: pointer;
+}
+
+.unselectBtn:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.optionRow {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  letter-spacing: 0.08em;
+  text-transform: none;
+  font-size: 12px;
+}
+
+.optionRow input {
+  width: 14px;
+  height: 14px;
+  accent-color: #1a1a1a;
+}
+
+@media (max-width: 992px) {
+  .sidebar {
+    width: 100%;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 24px;
+  }
+
+  .countRow,
+  .checkboxRow {
+    width: 100%;
+  }
+
+  .section {
+    flex: 1 1 45%;
+  }
+}
+
+@media (max-width: 600px) {
+  .sidebar {
+    flex-direction: column;
+  }
+}

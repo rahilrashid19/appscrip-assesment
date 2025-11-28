@@ -1,0 +1,87 @@
+.filterBar {
+  border-bottom: 1px solid #ececec;
+  border-top: 1px solid #ececec;
+  background: #fff;
+  position: sticky;
+  top: 120px;
+  z-index: 95;
+}
+
+.filterContent {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 18px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+  letter-spacing: 0.18em;
+}
+
+.filterLeft {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.filterToggle {
+  border: none;
+  background: none;
+  font-weight: 700;
+  letter-spacing: 0.25em;
+  cursor: pointer;
+}
+
+.filterToggle:hover {
+  color: #555;
+}
+
+.separator {
+  opacity: 0.4;
+}
+
+.itemCount {
+  font-weight: 600;
+}
+
+.filterRight {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.sortLabel {
+  font-size: 12px;
+}
+
+.sortSelect {
+  border: 1px solid #e0e0e0;
+  border-radius: 999px;
+  padding: 8px 18px;
+  font-size: 12px;
+  letter-spacing: 0.15em;
+  background: #fff;
+}
+
+@media (max-width: 900px) {
+  .filterContent {
+    flex-direction: column;
+    gap: 14px;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 600px) {
+  .filterBar {
+    top: 150px;
+  }
+
+  .filterContent {
+    padding: 16px;
+    letter-spacing: 0.1em;
+  }
+
+  .filterLeft {
+    flex-wrap: wrap;
+  }
+}
